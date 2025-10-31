@@ -1,0 +1,2 @@
+C:/Users/ngetz/Projects/cudaRotation/build/CMakeFiles/edit_cache.dir
+C:/Users/ngetz/Projects/cudaRotation/build/CMakeFiles/rebuild_cache.dir
